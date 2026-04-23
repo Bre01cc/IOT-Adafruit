@@ -21,3 +21,13 @@ app.get("/sensor", (req,res) =>{
 
     res.send("ok");
 });
+
+app.get("/dados", (req,res)=>{
+    res.json(dados);
+});
+
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => { 
+    console.log("Servidor rodando");
+})
